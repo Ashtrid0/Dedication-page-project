@@ -1,0 +1,52 @@
+body {
+  background-color: #dacaa4;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 50%vw;
+  color: #58047cfa;
+}
+
+figcaption {
+  text-align: center;
+}
+
+img {
+  display: block;
+  margin: auto;
+  width: 80%;
+}
+
+figcaption {
+  font-size: 2vw;
+}
+
+h1 {
+  text-align: center;
+  font-size: 5vw;
+}
+
+h2 {
+  font-size: 3vw;
+}
+
+p {
+  font-size: 2vw;
+}
+
+article {
+  border: 5px dotted black;
+  padding: 8px;
+  text-align: center;
+  background-color: rgba(142, 134, 134, 0.177);
+}
+
+a:link {
+  color: black;
+}
+
+a:hover {
+  color: blue;
+}
+
+a:visited {
+  color: red;
+}
